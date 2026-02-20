@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    color: white;
+    background-color: black;
+    font-family: system-ui;
+}
+ul{
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+/* container  */
+.container{
+    margin: 0 auto;
+    padding: 0 15px ;
+}
+/* Small screen */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+/* Medium screen */
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+/* Large screen */
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+/* ========== */
+header.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+}
+header.container .logo{
+    font-size: 30px;
+}
+header.container nav {
+    width: 55%;
+}
+header.container nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header.container nav ul li a {
+    font-size: 1em;
+    transition: 0.3s;
+    color: #d3d3d3;
+}
+header.container nav ul li a:hover {
+    font-size: 1.1em;
+    background-color: #dddddd09;
+    padding: 4px;
+    color: white;
+}
+@media(max-width:992px){
+    header.container nav {
+        width: 70%;
+    }
+}
+.container.box {
+    display: flex;
+    justify-content: space-between;
+}
+.discription {
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    margin-top: 150px;
+}
+.discription h1{
+    font-size: 30px;
+}
+.discription p {
+    font-size: 17px;
+}
+.discription button {
+    border: none;
+    outline: none;
+    width: 120px;
+    padding: 5px;
+    border-radius: 60px;
+    margin-top: 20px;
+}
+.container.box .image {
+    max-width: 400px;
+}
+.container.box .image img {
+    width: 100%;
+    margin-top: 50px;
+}
+.phones {
+    height: 100px;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.phones img {
+    height: 100%;
+    cursor: pointer;
+    transition: .3s;
+}
+.phones img:hover {
+    transform: scale(1.1);
+}
